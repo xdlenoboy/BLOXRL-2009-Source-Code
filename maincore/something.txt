@@ -1,0 +1,6 @@
+ <?php
+if (isset($_USER['schooldude']) && $_USER['schooldude'] === 'yea') {
+    require_once $_SERVER["DOCUMENT_ROOT"] . "/maincore/Splasher.php";
+    Splasher::GenerateSplashHeader();
+}
+?>
