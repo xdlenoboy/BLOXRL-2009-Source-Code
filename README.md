@@ -1,6 +1,6 @@
 # BLOXRL-2009-Source-Code
 
-![blockorl](https://github.com/xdlenoboy/BLOXRL-2009-SOURCE-CODE/images/bloxd.png)
+![blockorl](https://github.com/xdlenoboy/BLOXRL-2009-Source-Code/blob/main/images/bloxd.png)
 
 > Bloxrl source from 2009 is here<br>I dont care if you use it, i want to help some guys to set up a fucking working revival.<br> Ah bro, this cost to me all my time, for now working on a new age of this thing<br><h3 ><b>use it with your own risk</b></h3>
 - Lenop<br>
